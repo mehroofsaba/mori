@@ -1,4 +1,4 @@
-# MORI - The Thought Garden 🌷
+# MORI-The Thought Garden 🌷
 
 ### Plant your thoughts. Grow your days.
 
@@ -54,7 +54,7 @@ Describe everything on your mind in your own words. MORI helps turn that unstruc
 
 Nothing gets planted without your approval.
 
-### 03. Daily Plan - Find your next step
+### 03. Daily Plan-Find your next step
 
 A flexible planning companion that helps organise your workload into a sensible sequence.
 
@@ -70,7 +70,7 @@ It can break larger tasks into smaller actions, account for breaks, and help you
 
 You can also move tasks out of today's plan without treating unfinished work as failure.
 
-### 04. Ask Mori - A companion for difficult moments
+### 04. Ask Mori-A companion for difficult moments
 
 Not every obstacle can be solved by rearranging a checklist.
 
